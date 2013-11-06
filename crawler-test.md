@@ -1,3 +1,5 @@
+## Corpus of test sites
+
 ### Top ten sites (according to [Alexa](http://www.alexa.com/topsites)):
 
     http://google.com
@@ -31,3 +33,14 @@ Note: These could be broken at the crawler level, or any other level in Perma.cc
     http://www.levin.senate.gov/newsroom/press/release/?id=14bf4e07-8476-4f36-ba03-91a9e7c52f27
     http://kokkai.ndl.go.jp/SENTAKU/sangiin/093/1260/09311111260003c.html
     http://www.berlin.de/orte/sehenswuerdigkeiten/checkpoint-charlie/index.en.php
+
+
+## Crawlers
+
+We need a crawler that will index the source (HTML markup, CSS, JS, images, and other assets). WARC output is nice.
+
+Candidates include:
+* Internet Archive's [Heretrix](https://webarchive.jira.com/wiki/display/Heritrix/Heritrix) and [Wayback](https://webarchive.jira.com/wiki/display/wayback/Wayback+Installation+and+Configuration+Guide)
+* [GNU Wget](http://www.gnu.org/software/wget/)
+* [Aleph Archive](http://aleph-archives.com/)'s UXTR (and Wayback for replay?)
+* [WARCProxy](https://github.com/odie5533/WarcProxy) (and Wayback for replay?)
