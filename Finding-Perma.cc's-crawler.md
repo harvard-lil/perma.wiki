@@ -14,7 +14,9 @@ Worldwide. According to [Alexa](http://www.alexa.com/topsites)
     http://live.com
     http://twitter.com
 
-### Top ten list form Hacker News 
+### Top ten list form Hacker News
+From Nov 06, 2013 at about 3:00pm
+
     https://www.facebook.com/notes/facebook-engineering/presto-interacting-with-petabytes-of-data-at-facebook/10151786197628920
     http://www.forbes.com/sites/andygreenberg/2013/11/06/silk-road-2-0-launches-promising-a-resurrected-black-market-for-the-dark-web/
     http://edition.cnn.com/2013/11/05/opinion/annan-cordoso-humane-drug-policy/
