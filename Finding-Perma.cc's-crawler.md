@@ -47,3 +47,21 @@ Candidates include:
 * [GNU Wget](http://www.gnu.org/software/wget/)
 * [Aleph Archive](http://aleph-archives.com/)'s UXTR (and Wayback for replay?)
 * [WARCProxy](https://github.com/odie5533/WarcProxy) (and Wayback for replay?)
+* Chrome (see below)
+* Firefox with Mozilla Archive Format plugin (see below)
+
+### Mainstream rendering engines as archivers
+
+The alternative to one of the custom archival tools above is to piggyback on one of the popular, open-source rendering engines -- Chromium/Webkit or Firefox in particular.
+
+This is the same strategy we're using for our screen capture: PhantomJS renders the page identically to Chrome (in theory), so sites that work in Chrome will also work for our screen capture. Since just about every site is tested against Chrome, that's the best screen capture we can hope for. It's not going to work for 100% of sites, but any alternative would be worse. The general rule would be: we should take our screenshot using the current most popular browser if possible.
+
+Likewise, the list of files we need to save to get a good reliable archive is, at a minimum, _the list of files PhantomJS had to download to generate a good screenshot._ Right? So the general rule would be, our archive tool should at a minimum archive all of the files that the most popular browser downloads in order to render the page. If we just hacked PhantomJS to save a copy of everything it had to download when taking the screenshot, we'd be 90% of the way there.
+
+The remaining problem is how to edit all the saved files so the relative links still work; I think we really don't want to be writing that code ourselves. So the question is, are there any tools that use Chrome or Firefox for parsing and rendering, but then save all the files so they're properly edited into an offline archive? Ideally we want this tool to be used by a whole lot of people so it's as widely tested as possible.
+
+I looked around and PhantomJS doesn't have that capability built in as far as I can tell. It's seen as a Chromium-level feature instead of a Webkit-level feature. So one braindead-but-appealing option is to right-click in Chrome, choose Save as ..., and save as "Webpage, Complete." Incredibly simple, probably the most widely-used page archiving tool there is.
+
+A similar option -- more sophisticated, less widely used -- is [Mozilla Archive Format](http://maf.mozdev.org/). This is a semi-official (?) plugin that allows Firefox to save zipped archives that "Include video and audio, WebM, Vorbis, Theora and more" in an open "MAFF" format defined by Mozilla.
+
+So basically the suggestion is to include ordinary Chrome and Firefox (with MAF plugin) archives alongside the ones by dedicated archiving tools. If they're better, then we can figure out how to generate them from the command line.
