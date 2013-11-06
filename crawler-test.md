@@ -1,4 +1,4 @@
-## Top 10 sites (according to [Alexa](http://www.alexa.com/topsites)):
+### Top ten sites (according to [Alexa](http://www.alexa.com/topsites)):
 
     http://google.com
     http://facebook.com
@@ -11,8 +11,7 @@
     http://live.com
     http://twitter.com
 
-
-## Top 10 list form Hacker News 
+### Top ten list form Hacker News 
     https://www.facebook.com/notes/facebook-engineering/presto-interacting-with-petabytes-of-data-at-facebook/10151786197628920
     http://www.forbes.com/sites/andygreenberg/2013/11/06/silk-road-2-0-launches-promising-a-resurrected-black-market-for-the-dark-web/
     http://edition.cnn.com/2013/11/05/opinion/annan-cordoso-humane-drug-policy/
@@ -22,3 +21,13 @@
     http://www.gq.com/life/fitness/201311/six-day-water-fast-diet?printable=true
     https://medium.com/entrepreneur-advice/4e8aff11668e
     https://hacks.mozilla.org/2013/11/firefox-developer-tools-episode-27-edit-as-html-codemirror-more/
+
+
+### Five most recently submitted problem sites
+Note: These could be broken at the crawler level, or any other level in Perma.cc
+
+    http://www.hurricaneanalytics.com/2013/02/three_levee_fact
+    http://vietnamnet.vn/vn/chinh-tri/33802/sua-hien-phap--giai-ma--quyen-luc-nha-nuoc-thuoc-ve-dan-.html
+    http://www.levin.senate.gov/newsroom/press/release/?id=14bf4e07-8476-4f36-ba03-91a9e7c52f27
+    http://kokkai.ndl.go.jp/SENTAKU/sangiin/093/1260/09311111260003c.html
+    http://www.berlin.de/orte/sehenswuerdigkeiten/checkpoint-charlie/index.en.php
