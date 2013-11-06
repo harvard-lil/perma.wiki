@@ -1,7 +1,7 @@
 ## Corpus of test sites
 
-### Top ten sites (according to [Alexa](http://www.alexa.com/topsites)):
-
+### Top ten sites:
+Worldwide. According to [Alexa](http://www.alexa.com/topsites)
     http://google.com
     http://facebook.com
     http://youtube.com
