@@ -47,6 +47,7 @@ Candidates include:
 * [GNU Wget](http://www.gnu.org/software/wget/)
 * [Aleph Archive](http://aleph-archives.com/)'s UXTR (and Wayback for replay?)
 * [WARCProxy](https://github.com/odie5533/WarcProxy) (and Wayback for replay?)
+* [HTTrack](http://www.httrack.com/html/fcguide.html)
 * Chrome (see below)
 * Firefox with Mozilla Archive Format plugin (see below)
 
