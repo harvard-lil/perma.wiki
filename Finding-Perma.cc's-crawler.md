@@ -42,16 +42,24 @@ Note: These could be broken at the crawler level, or any other level in Perma.cc
 
 We need a crawler that will index the source (HTML markup, CSS, JS, images, and other assets). WARC output is nice.
 
-Candidates include:
+### Previous comparisons
+
+WARCProxy has a [comparison](https://github.com/odie5533/WarcProxy#comparison) of a few options (including Wayback, WARCProxy, and wget) used on the PC Gamer website, with pictures. The bottom line is: "The only method used that crawled the Flash ads on the site was using WarcProxy to manually navigate to the site." In other words, they browsed the site in an ordinary browser, and had a proxy server record every http request into a WARC file.
+
+### Candidates
+
 * Internet Archive's [Heretrix](https://webarchive.jira.com/wiki/display/Heritrix/Heritrix) and [Wayback](https://webarchive.jira.com/wiki/display/wayback/Wayback+Installation+and+Configuration+Guide)
 * [GNU Wget](http://www.gnu.org/software/wget/)
 * [Aleph Archive](http://aleph-archives.com/)'s UXTR (and Wayback for replay?)
 * [WARCProxy](https://github.com/odie5533/WarcProxy) (and Wayback for replay?)
+* [WarcMITMProxy](https://github.com/odie5533/WarcMITMProxy) (version of WARCProxy that can handle https sites)
 * [HTTrack](http://www.httrack.com/html/fcguide.html)
 * Chrome (see below)
 * Firefox with Mozilla Archive Format plugin (see below)
 
 ### Mainstream rendering engines as archivers
+
+__Update__: What is discussed below is basically equivalent to using WarcMITMProxy to capture a PhantomJS or Selenium session, assuming we have some way to then play the WARC back.
 
 The alternative to one of the custom archival tools above is to piggyback on one of the popular, open-source rendering engines -- Chromium/Webkit or Firefox in particular.
 
