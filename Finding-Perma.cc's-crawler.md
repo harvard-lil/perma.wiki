@@ -54,6 +54,7 @@ WARCProxy has a [comparison](https://github.com/odie5533/WarcProxy#comparison) o
 * [WARCProxy](https://github.com/odie5533/WarcProxy) (and Wayback for replay?)
 * [WarcMITMProxy](https://github.com/odie5533/WarcMITMProxy) (version of WARCProxy that can handle https sites)
 * [HTTrack](http://www.httrack.com/html/fcguide.html)
+* [archiveteam.org's list](http://www.archiveteam.org/index.php?title=The_WARC_Ecosystem)
 * Chrome (see below)
 * Firefox with Mozilla Archive Format plugin (see below)
 
