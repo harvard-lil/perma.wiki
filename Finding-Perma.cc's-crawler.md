@@ -75,3 +75,7 @@ I looked around and PhantomJS doesn't have that capability built in as far as I 
 A similar option -- more sophisticated, less widely used -- is [Mozilla Archive Format](http://maf.mozdev.org/). This is a semi-official (?) plugin that allows Firefox to save zipped archives that "Include video and audio, WebM, Vorbis, Theora and more" in an open "MAFF" format defined by Mozilla.
 
 So basically the suggestion is to include ordinary Chrome and Firefox (with MAF plugin) archives alongside the ones by dedicated archiving tools. If they're better, then we can figure out how to generate them from the command line.
+
+### Features We Would Like:
+
+It would be cool if whatever tool we're using let us sign the WARCs -- after the archiving is complete, slap a signature on with a perma.cc private key to certify that the WARC accurately represents the archiving session. Maybe that's a separate layer, but if it happens to be built in, all the better.
