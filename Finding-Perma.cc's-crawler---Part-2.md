@@ -123,11 +123,9 @@ Based on this test series I see two possible next steps:
 
 _Currently underway._
 
-
 ##Test Series 4 - Implementing warc-_rewrite_ 
 
-If all goes well in Series 3, we should be ready to create an actual prototype.
-
+_Planned_ - If all goes well in Series 3, Series 4 should incorporate rewrite capability and bring us into the prototype phase.
 
 ## Comments/Notes
 
