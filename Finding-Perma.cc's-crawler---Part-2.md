@@ -125,7 +125,7 @@ _Currently underway._
 
 ##Test Series 4 - Implementing warc-_rewrite_ 
 
-_Planned_ - If all goes well in Series 3, Series 4 should incorporate rewrite capability and bring us into the prototype phase.
+_Planned_ - If all goes well in Series 3, Series 4 should incorporate rewrite capability and bring us into the prototyping phase.
 
 ## Comments/Notes
 
