@@ -119,7 +119,7 @@ Based on this test series I see two possible next steps:
 
 1. 1 & 2 at the same damn time. I'm trying to make it easy to rapidly interchange >> evaluate.
 
-##Test Series 3 - (WarcMITMProxy|warcprox) + (PhantomJS|SeleniumRC) + WarcReplay
+##Test Series 3 - (warcprox|Wget) + PhantomJS + 
 
 _Currently underway._
 
