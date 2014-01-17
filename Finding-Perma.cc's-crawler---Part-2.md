@@ -28,9 +28,9 @@ WarcMITMProxy is an HTTP(S) proxy that saves all web traffic to a file. The file
 
 ### [IA's warcprox](https://github.com/internetarchive/warcprox) - WARC writing MITM HTTP/S proxy
 
-**Applications:** Production. Alternative to WarcMITMProxy
+**Applications:** Production. This is a robust and well supported developed by the IA. 
 
-**Evaluations:** In Progress...
+**Evaluations:** warcprox has preformed very well and is the clear choice for Perma's archive tool.
 
 ## Browsers Tools
 
