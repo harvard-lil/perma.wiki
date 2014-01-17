@@ -119,13 +119,11 @@ Based on this test series I see two possible next steps:
 
 1. 1 & 2 at the same damn time. I'm trying to make it easy to rapidly interchange >> evaluate.
 
-##Test Series 3 - (warcprox|Wget) + PhantomJS + 
+##Test Series 3 - warcprox + PhantomJS + CDX-Writer
 
 _Currently underway._
 
-##Test Series 4 - Implementing warc-_rewrite_ 
 
-_Planned_ - If all goes well in Series 3, Series 4 should incorporate rewrite capability and bring us into the prototyping phase.
 
 ## Comments/Notes
 
