@@ -1,4 +1,4 @@
-## Bulk Archiving
+## Registrar Community Ideas
 
 * Scan a Word/PDF document for URLs and create Perma Links for them. System could return a list with the original URL and a Perma Link that could be tested. The system could then return a list with the original URL and a Perma link that could be tested.  It would also return a list of any URLs where Perma links could not be created. [A truly amazing development would be to insert the Perma link next to the original URL in a Word document]
 
